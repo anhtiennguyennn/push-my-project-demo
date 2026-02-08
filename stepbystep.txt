@@ -1,4 +1,8 @@
-git status
-git add .
-git commit -m "Who are you"
-git push origin main
+- Tao 1 GitHub repository (folder) - noi chua code
+- git init
+- Viet code
+- git status
+- git add .
+- git commit -m "your message"
+- git remote add origin http://...... (copy cau lenh nay tren github)
+- git push origin master
